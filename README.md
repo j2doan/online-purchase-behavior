@@ -37,7 +37,7 @@ Source: https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+inten
 
     Predicted ProductRelated_Duration = 866 − 21·Weekend[True] + 121·Informational + 48·Administrative − 4.87e+03·ExitRates
 
-## Checkpoint 1
+## Checkpoint 2
 
 ![](figures/checkpoint2.png)
 
@@ -55,3 +55,28 @@ Source: https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+inten
 
     log(p / (1 − p)) = -3.47 + 0.173·ProductRelated + 1.46·Browser_3 + … where p = P(EngagedUser = 1)
 
+## Checkpoint 3
+
+![](figures/checkpoint3.png)
+
+![](figures/checkpoint3_pca.png)
+
+### Models
+
+**Jacob**
+
+    Final model: random_forest with max_features = 22, fit on all 9095 training rows
+
+**Nicholas**
+
+    Final model: xgboost with n_estimators = 200, fit on all 9095 training rows
+
+### PCA
+
+**Matthew**
+
+    PC1 explains 31% and PC2 explains 17% of the variance
+
+    PC1 strongest loadings: ExitRates (+0.46), Administrative (-0.42), BounceRates (+0.41), ProductRelated (-0.36)
+    
+    PC2 strongest loadings: BounceRates (+0.49), Informational_Duration (+0.49), Informational (+0.48), ExitRates (+0.45)
